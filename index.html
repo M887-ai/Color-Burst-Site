@@ -1,0 +1,212 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Color Burst</title>
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@600&display=swap" rel="stylesheet">
+  <style>
+    html {
+      scroll-behavior: smooth;
+    }
+
+    body {
+      margin: 0;
+      font-family: 'Montserrat', sans-serif;
+      background: linear-gradient(120deg, #ff9a9e, #fad0c4);
+      background-size: 200% 200%;
+      animation: gradientShift 10s ease infinite;
+      color: #333;
+    }
+
+    @keyframes gradientShift {
+      0% { background-position: 0% 50%; }
+      50% { background-position: 100% 50%; }
+      100% { background-position: 0% 50%; }
+    }
+
+    nav {
+      background-color: rgba(255, 255, 255, 0.3);
+      backdrop-filter: blur(10px);
+      padding: 15px 30px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      position: sticky;
+      top: 0;
+      z-index: 1000;
+    }
+
+    nav a {
+      color: #333;
+      text-decoration: none;
+      margin: 0 15px;
+      font-weight: bold;
+    }
+
+    nav a:hover {
+      color: #ff6a00;
+    }
+
+    .section {
+      padding: 60px 20px;
+      text-align: center;
+    }
+
+    h1, h2 {
+      color: #fff;
+      text-shadow: 2px 2px 5px rgba(0,0,0,0.3);
+    }
+
+    .card {
+      background: linear-gradient(135deg, #a1c4fd, #c2e9fb);
+      border-radius: 20px;
+      padding: 30px;
+      box-shadow: 0 10px 20px rgba(0,0,0,0.2);
+      max-width: 500px;
+      margin: auto;
+      transition: transform 0.3s ease;
+    }
+
+    .card:hover {
+      transform: scale(1.05);
+    }
+
+    img {
+      width: 100%;
+      border-radius: 15px;
+      margin-bottom: 20px;
+    }
+
+    button {
+      padding: 12px 25px;
+      font-size: 1em;
+      background: linear-gradient(to right, #ff6a00, #ee0979);
+      color: white;
+      border: none;
+      border-radius: 30px;
+      cursor: pointer;
+      transition: background 0.3s ease;
+    }
+
+    button:hover {
+      background: linear-gradient(to right, #ee0979, #ff6a00);
+    }
+
+    .about-icons {
+      display: flex;
+      justify-content: center;
+      gap: 40px;
+      margin-top: 30px;
+      flex-wrap: wrap;
+    }
+
+    .icon-box {
+      background: rgba(255,255,255,0.2);
+      backdrop-filter: blur(8px);
+      padding: 20px;
+      border-radius: 15px;
+      width: 120px;
+      text-align: center;
+      box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+    }
+
+    .icon-box i {
+      font-size: 2em;
+      margin-bottom: 10px;
+      color: #ff6a00;
+    }
+
+    form {
+      max-width: 400px;
+      margin: auto;
+      display: flex;
+      flex-direction: column;
+      gap: 15px;
+    }
+
+    input, textarea {
+      padding: 10px;
+      border-radius: 8px;
+      border: none;
+      font-size: 1em;
+    }
+
+    footer {
+      text-align: center;
+      padding: 30px;
+      font-size: 0.9em;
+      color: #fff;
+      text-shadow: 1px 1px 3px rgba(0,0,0,0.2);
+    }
+
+    @media (max-width: 600px) {
+      nav {
+        flex-direction: column;
+      }
+      .about-icons {
+        flex-direction: column;
+        gap: 20px;
+      }
+    }
+  </style>
+  <script src="https://kit.fontawesome.com/a076d05399.js" crossorigin="anonymous"></script>
+</head>
+<body>
+
+  <nav>
+    <div><strong>ColorBurst</strong></div>
+    <div>
+      <a href="#home">Home</a>
+      <a href="#about">About</a>
+      <a href="#contact">Contact</a>
+    </div>
+  </nav>
+
+  <section id="home" class="section">
+    <h1>🌈 Welcome to Color Burst</h1>
+    <p>Experience the magic of vibrant design and joyful energy!</p>
+    <div class="card">
+      <img src="https://via.placeholder.com/450x250.png?text=Colorful+Image" alt="Colorful Visual" />
+      <button onclick="alert('You just added a splash of joy!')">Click for Color</button>
+    </div>
+  </section>
+
+  <section id="about" class="section">
+    <h2>🧑‍💻 About Me</h2>
+    <p>I love creating colorful, interactive websites that make people smile.</p>
+    <div class="about-icons">
+      <div class="icon-box">
+        <i class="fas fa-paint-brush"></i>
+        <div>Design</div>
+      </div>
+      <div class="icon-box">
+        <i class="fas fa-code"></i>
+        <div>Code</div>
+      </div>
+      <div class="icon-box">
+        <i class="fas fa-mobile-alt"></i>
+        <div>Responsive</div>
+      </div>
+    </div>
+  </section>
+
+  <section id="contact" class="section">
+    <h2>📬 Contact Me</h2>
+    <form>
+      <input type="text" placeholder="Your Name" required />
+      <input type="email" placeholder="Your Email" required />
+      <textarea rows="4" placeholder="Your Message"></textarea>
+      <button type="submit">Send Message</button>
+    </form>
+  </section>
+
+  <footer>
+    Made with 💖 and a whole lot of color • © 2025
+  </footer>
+
+</body>
+</html>
+
+
+
